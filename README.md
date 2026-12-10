@@ -1,5 +1,6 @@
 <h1 align="center">
   <b>Friday Night Funkin'</b>
+  <br>
   <b>Rainbow Engine</b>
 </h1>
 <h3 align="center">
