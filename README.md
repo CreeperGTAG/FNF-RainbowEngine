@@ -1,13 +1,9 @@
-# FNF-RainbowEngine
+<h1 align="center">
+  <b>Friday Night Funkin'</b>
+  <b>Rainbow Engine</b>
+</h1>
+<h3 align="center">
+  <b>Rainbow Engine is a heavily personalized fork of Psych Engine</b>
+</h3>
 
-An FNF engine with the base of PE 0.6.3 with more features built in
-
-## Features
-
-- Seperate Noteskins
-- Popups (event)
-- Judgement Counter
-- Togglable Watermark
-- Bambi Text
-- Credits
-- More that I can't fit on this list
+**Note that this readme is in progress**
